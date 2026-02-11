@@ -9,6 +9,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  base: '/kernel_space/',
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),

@@ -1,3 +1,12 @@
 /node_modules
 /package-lock.json
 /.env.local
+/dist
+/src/data/albums.ts
+/src/data/diy.ts
+/src/data/games.ts
+/src/pages/DIY.tsx
+/src/pages/GameDetail.tsx
+/src/pages/Games.tsx
+/src/pages/PhotoAlbum.tsx
+/src/pages/Photos.tsx

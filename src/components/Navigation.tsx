@@ -1,11 +1,16 @@
 import { Link, useLocation } from 'react-router-dom';
-import { UserRound } from 'lucide-react';
+import { UserRound, Code, Camera, Wrench, Globe, Gamepad2 } from 'lucide-react';
 
 const Navigation = () => {
   const location = useLocation();
 
   const navItems = [
-    { path: '/about',    label: 'About',    icon: UserRound          },
+    { path: '/coding',   label: 'Coding',   icon: Code       },
+    //{ path: '/photos',   label: 'Photos',   icon: Camera     },
+    //{ path: '/diy',      label: 'DIY',      icon: Wrench     },
+    { path: '/websites', label: 'Websites', icon: Globe      },
+    //{ path: '/games',    label: 'Games',    icon: Gamepad2   },
+    { path: '/about',    label: 'About',    icon: UserRound  },
   ];
 
   return (
