@@ -3,8 +3,8 @@ import Layout from './components/Layout';
 import Home from './pages/Home';
 import About from './pages/About';
 import Coding from './pages/Coding';
-//import Photos from './pages/Photos';
-//import PhotoAlbum from './pages/PhotoAlbum';
+import Photos from './pages/Photos';
+import PhotoAlbum from './pages/PhotoAlbum';
 //import DIY from './pages/DIY';
 import Websites from './pages/Websites';
 //import Games from './pages/Games';
@@ -18,8 +18,8 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/coding" element={<Coding />} />
-          {/*<Route path="/photos" element={<Photos />} />*/}
-          {/*<Route path="/photos/:albumId" element={<PhotoAlbum />} />*/}
+          <Route path="/photos" element={<Photos />} />
+          <Route path="/photos/:albumId" element={<PhotoAlbum />} />
           {/*<Route path="/diy" element={<DIY />} />*/}
           <Route path="/websites" element={<Websites />} />
           {/*<Route path="/games" element={<Games />} />*/}

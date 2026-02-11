@@ -10,7 +10,7 @@ const Photos = () => {
         <h2 className="doto sm:text-5xl font-bold text-white mb-4">Photography</h2>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
         {albums.map((album) => (
           <Link
             key={album.id}
@@ -23,7 +23,7 @@ const Photos = () => {
                 alt={album.title}
                 className="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110"
               />
-              <div className="absolute top-4 right-4 bg-black/50 backdrop-blur-sm text-white px-3 py-1 rounded-full text-sm">
+              <div className="absolute top-4 right-4 bg-black/50 backdrop-blur-sm text-white px-3 py-1 text-sm">
                 {album.photoCount} photos
               </div>
             </div>
@@ -48,7 +48,7 @@ const Photos = () => {
                   <span>{album.camera}</span>
                 </div>
                 <div className="text-xs text-gray-500 mt-2">
-                  {album.settings}
+                  {album.lens}
                 </div>
               </div>
             </div>

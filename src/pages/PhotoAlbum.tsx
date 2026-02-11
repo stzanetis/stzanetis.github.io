@@ -1,13 +1,13 @@
 import { useParams, Link } from 'react-router-dom';
-import { ArrowLeft, Camera, MapPin, Calendar, Download, Heart, Eye } from 'lucide-react';
+import { ArrowLeft, Camera, MapPin, Calendar } from 'lucide-react';
 import { useState } from 'react';
-import { albumDetails, type Photo } from '../data/albums';
+import { albums, type Photo } from '../data/albums';
 
 const PhotoAlbum = () => {
   const { albumId } = useParams<{ albumId: string }>();
   const [selectedPhoto, setSelectedPhoto] = useState<Photo | null>(null);
 
-  const album = albumDetails[Number(albumId)];
+  const album = albums.find(a => a.id === Number(albumId));
 
   if (!album) {
     return (
@@ -62,36 +62,29 @@ const PhotoAlbum = () => {
       </div>
 
       {/* Photo Grid */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         {album.photos.map((photo) => (
           <div
             key={photo.id}
-            className="group cursor-pointer bg-[#282828] overflow-hidden hover:bg-[#3a3a3a] transition-all duration-300 transform hover:scale-105"
+            className="group cursor-pointer bg-[#282828] overflow-hidden hover:bg-[#3a3a3a] transition-all duration-300 transform hover:scale-105 flex flex-col"
             onClick={() => setSelectedPhoto(photo)}
           >
-            <div className="relative overflow-hidden">
+            <div className="relative overflow-hidden bg-black/20">
               <img
                 src={photo.src}
-                alt={photo.alt}
-                className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
+                className="w-full h-full object-contain "
               />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300" />
-              <div className="absolute top-2 right-2 bg-black/50 backdrop-blur-sm rounded-full p-2 opacity-0 group-hover:opacity-100 transition-opacity">
-                <Eye className="text-white" size={16} />
-              </div>
+              <div className="absolute inset-0" />
             </div>
             
-            {photo.caption && (
-              <div className="p-4">
-                <p className="text-gray-300 text-sm">{photo.caption}</p>
-                <div className="flex justify-between items-center mt-2 text-xs text-gray-400">
-                  <span>{photo.settings.focal}</span>
-                  <span>{photo.settings.aperture}</span>
-                  <span>{photo.settings.shutter}</span>
-                  <span>ISO {photo.settings.iso}</span>
-                </div>
+            <div className="p-4">
+              <div className="flex justify-between items-center text-xs text-gray-400">
+                <span className="font-bold text-sm">Focal:</span> <span>{photo.settings.focal}</span>
+                <span className="font-bold text-sm">Aperture:</span> <span>f/{photo.settings.aperture}</span>
+                <span className="font-bold text-sm">Shutter:</span> <span>{photo.settings.shutter}</span>
+                <span className="font-bold text-sm">ISO:</span> <span>{photo.settings.iso}</span>
               </div>
-            )}
+            </div>
           </div>
         ))}
       </div>
@@ -112,31 +105,8 @@ const PhotoAlbum = () => {
             
             <img
               src={selectedPhoto.src}
-              alt={selectedPhoto.alt}
               className="max-w-full max-h-full object-contain"
             />
-            
-            {selectedPhoto.caption && (
-              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-                <p className="text-white mb-2">{selectedPhoto.caption}</p>
-                <div className="flex justify-between items-center text-sm text-gray-300">
-                  <div className="flex space-x-4">
-                    <span>{selectedPhoto.settings.focal}</span>
-                    <span>{selectedPhoto.settings.aperture}</span>
-                    <span>{selectedPhoto.settings.shutter}</span>
-                    <span>ISO {selectedPhoto.settings.iso}</span>
-                  </div>
-                  <div className="flex space-x-2">
-                    <button className="p-2 bg-white/20 hover:bg-white/30 transition-colors">
-                      <Heart size={16} />
-                    </button>
-                    <button className="p-2 bg-white/20 hover:bg-white/30 transition-colors">
-                      <Download size={16} />
-                    </button>
-                  </div>
-                </div>
-              </div>
-            )}
           </div>
         </div>
       )}
