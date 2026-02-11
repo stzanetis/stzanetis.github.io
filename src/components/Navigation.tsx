@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import { UserRound, Code, Camera, Wrench, Globe, Gamepad2 } from 'lucide-react';
+import { UserRound, Code, Globe } from 'lucide-react';
 
 const Navigation = () => {
   const location = useLocation();
