@@ -21,7 +21,7 @@ const Coding = () => {
           >
             <div className="relative">
               <img
-                src={project.image_url}
+                src={project.image}
                 alt={project.title}
                 className="w-full h-48 object-cover"
               />
