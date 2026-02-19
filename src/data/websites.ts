@@ -16,7 +16,7 @@ export const websites: Website[] = [
         description: 'A B2B e-shop platform focused on selling catering products',
         category: 'e-shop',
         technologies: ['React', 'TypeScript', 'Supabase', 'PHP'],
-        image: '/stzanetis/images/websites/allpaperpack.png',
+        image: '/images/websites/allpaperpack.png',
         liveUrl: 'https://allpaperpack.gr',
         date: '2026-01-01'
     },
@@ -26,7 +26,7 @@ export const websites: Website[] = [
         description: 'A web application for displaying data from a sea parameter logging and sensor hub',
         category: 'Web App',
         technologies: ['React', 'TypeScript'],
-        image: '/stzanetis/images/websites/splash.png',
+        image: '/images/websites/splash.png',
         liveUrl: 'https://stzanetis.github.io/SPLASH/',
         date: '2025-08-02'
     }
