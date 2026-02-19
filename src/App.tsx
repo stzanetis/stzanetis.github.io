@@ -6,6 +6,7 @@ import Coding from './pages/Coding';
 import Photos from './pages/Photos';
 import PhotoAlbum from './pages/PhotoAlbum';
 import Websites from './pages/Websites';
+import NotFound from './pages/NotFound';
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           <Route path="/photos" element={<Photos />} />
           <Route path="/photos/:albumId" element={<PhotoAlbum />} />
           <Route path="/websites" element={<Websites />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </Layout>
     </Router>
