@@ -17,7 +17,7 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['Python'],
     date: '2023-12-12',
     github_link: 'https://github.com/stzanetis/SpotiDown',
-    image: '/kernel_space/images/coding/spotidown.png',
+    image: '/stzanetis/images/coding/spotidown.png',
     featured: true
   },
   {
@@ -27,7 +27,7 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['C++', 'CUDA'],
     date: '2025-01-20',
     github_link: 'https://github.com/stzanetis/BitonicSortCUDA/tree/main',
-    image: '/kernel_space/images/coding/bitonic.png',
+    image: '/stzanetis/images/coding/bitonic.png',
     featured: false
   },
   {
@@ -37,7 +37,7 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['C', 'Python'],
     date: '2025-09-20',
     github_link: 'https://github.com/stzanetis/ESPX-CryptoAnalysis',
-    image: '/kernel_space/images/coding/CryptoAnalysis.png',
+    image: '/stzanetis/images/coding/CryptoAnalysis.png',
     featured: true
   },
   {
@@ -47,7 +47,17 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['C++'],
     date: '2024-11-20',
     github_link: 'https://github.com/stzanetis/ParallelkNNSearch/tree/main',
-    image: '/kernel_space/images/coding/ParallelkNNSearch.png',
+    image: '/stzanetis/images/coding/ParallelkNNSearch.png',
+    featured: false
+  },
+  {
+    id: 5,
+    title: 'RISC-V processor using Verilog',
+    description: 'A RISC-V processor implemnted in verilog as part of an assignment in the  Digital Systems Hardware in Low Level Logic 1 course',
+    tools_used: ['Verilog'],
+    date: '2025-01-15',
+    github_link: 'https://github.com/stzanetis/RISC-VProcessor',
+    image: '/stzanetis/images/coding/RISC-VProcessor.png',
     featured: false
   }
 ];

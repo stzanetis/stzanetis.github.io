@@ -9,9 +9,7 @@ const Navigation = () => {
   const navItems = [
     { path: '/coding',   label: 'Coding',   icon: Code       },
     { path: '/photos',   label: 'Photos',   icon: Camera     },
-    //{ path: '/diy',      label: 'DIY',      icon: Wrench     },
     { path: '/websites', label: 'Websites', icon: Globe      },
-    //{ path: '/games',    label: 'Games',    icon: Gamepad2   },
     { path: '/about',    label: 'About',    icon: UserRound  },
   ];
 
