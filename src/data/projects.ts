@@ -17,7 +17,7 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['Python'],
     date: '2023-12-12',
     github_link: 'https://github.com/stzanetis/SpotiDown',
-    image: '/stzanetis/images/coding/spotidown.png',
+    image: '/images/coding/spotidown.png',
     featured: true
   },
   {
@@ -27,8 +27,8 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['C++', 'CUDA'],
     date: '2025-01-20',
     github_link: 'https://github.com/stzanetis/BitonicSortCUDA/tree/main',
-    image: '/stzanetis/images/coding/bitonic.png',
-    featured: false
+    image: '/images/coding/bitonic.png',
+    featured: true
   },
   {
     id: 3,
@@ -37,7 +37,7 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['C', 'Python'],
     date: '2025-09-20',
     github_link: 'https://github.com/stzanetis/ESPX-CryptoAnalysis',
-    image: '/stzanetis/images/coding/CryptoAnalysis.png',
+    image: '/images/coding/CryptoAnalysis.png',
     featured: true
   },
   {
@@ -47,8 +47,8 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['C++'],
     date: '2024-11-20',
     github_link: 'https://github.com/stzanetis/ParallelkNNSearch/tree/main',
-    image: '/stzanetis/images/coding/ParallelkNNSearch.png',
-    featured: false
+    image: '/images/coding/ParallelkNNSearch.png',
+    featured: true
   },
   {
     id: 5,
@@ -57,7 +57,7 @@ export const codingProjects: CodingProject[] = [
     tools_used: ['Verilog'],
     date: '2025-01-15',
     github_link: 'https://github.com/stzanetis/RISC-VProcessor',
-    image: '/stzanetis/images/coding/RISC-VProcessor.png',
+    image: '/images/coding/RISC-VProcessor.png',
     featured: false
   }
 ];
