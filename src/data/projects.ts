@@ -18,7 +18,7 @@ export const codingProjects: CodingProject[] = [
     date: '2023-12-12',
     github_link: 'https://github.com/stzanetis/SpotiDown',
     image: '/images/coding/spotidown.png',
-    featured: true
+    featured: false
   },
   {
     id: 2,
@@ -48,7 +48,7 @@ export const codingProjects: CodingProject[] = [
     date: '2024-11-20',
     github_link: 'https://github.com/stzanetis/ParallelkNNSearch/tree/main',
     image: '/images/coding/ParallelkNNSearch.png',
-    featured: true
+    featured: false
   },
   {
     id: 5,
@@ -59,5 +59,15 @@ export const codingProjects: CodingProject[] = [
     github_link: 'https://github.com/stzanetis/RISC-VProcessor',
     image: '/images/coding/RISC-VProcessor.png',
     featured: false
+  },
+  {
+    id: 6,
+    title: 'SOCrates',
+    description: 'SOCrates is an AI-powered SIEM/SOAR platform that ingests network logs, autonomously triages alerts using LLM agents, and enables analysts to investigate and respond through a conversational interface, reducing alert fatigue.',
+    tools_used: ['Python', 'Typescript'],
+    date: '2026-03-15',
+    github_link: 'https://github.com/GitHappens-net/SOCrates',
+    image: '/images/coding/SOCrates.png',
+    featured: true
   }
 ];

@@ -70,7 +70,7 @@ export const interests: string[] = [
 
 export const profile = {
   name: 'Savvas Tzanetis',
-  image: 'https://media.licdn.com/dms/image/v2/D4E03AQH03-SlW3oe8g/profile-displayphoto-scale_400_400/B4EZmRHESTKUAg-/0/1759076174889?e=1772668800&v=beta&t=XKFoVZDZDfVuBZO2mk_RFEE0Z-1u6G1xdAsQBoa3EjM',
+  image: 'profile.png',
   github: 'https://github.com/stzanetis',
   linkedin: 'https://www.linkedin.com/in/savvas-tzanetis/',
   email: 'savvastzanetis@gmail.com',
