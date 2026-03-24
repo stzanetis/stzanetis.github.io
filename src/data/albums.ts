@@ -39,37 +39,71 @@ export const albums: Album[] = [
       {
         id: '1',
         src: '/images/albums/giannena/DSC_2667.jpg',
-        settings: { iso: '160', aperture: 'f/5.6', shutter: '1/125s', focal: '34mm' }
+        settings: { iso: '160', aperture: '5.6', shutter: '1/125s', focal: '34mm' }
       },
       {
         id: '2',
         src: '/images/albums/giannena/DSC_2770.jpg',
-        settings: { iso: '100', aperture: 'f/9', shutter: '1/320s', focal: '31mm' }
+        settings: { iso: '100', aperture: '9', shutter: '1/320s', focal: '31mm' }
       },
       {
         id: '3',
         src: '/images/albums/giannena/DSC_2779.jpg',
-        settings: { iso: '140', aperture: 'f/5.6', shutter: '1/500s', focal: '70mm' }
+        settings: { iso: '140', aperture: '5.6', shutter: '1/500s', focal: '70mm' }
       },
       {
         id: '4',
         src: '/images/albums/giannena/DSC_2824.jpg',
-        settings: { iso: '320', aperture: 'f/5.6', shutter: '1/125s', focal: '80mm' }
+        settings: { iso: '320', aperture: '5.6', shutter: '1/125s', focal: '80mm' }
       },
       {
         id: '5',
         src: '/images/albums/giannena/DSC_2846.jpg',
-        settings: { iso: '100', aperture: 'f/6.3', shutter: '1/160s', focal: '31mm' }
+        settings: { iso: '100', aperture: '6.3', shutter: '1/160s', focal: '31mm' }
       },
       {
         id: '6',
         src: '/images/albums/giannena/DSC_2854.jpg',
-        settings: { iso: '100', aperture: 'f/8', shutter: '1/250s', focal: '52mm' }
+        settings: { iso: '100', aperture: '8', shutter: '1/250s', focal: '52mm' }
       },
       {
         id: '7',
         src: '/images/albums/giannena/DSC_2859.jpg',
-        settings: { iso: '140', aperture: 'f/5.6', shutter: '1/500s', focal: '75mm' }
+        settings: { iso: '140', aperture: '5.6', shutter: '1/500s', focal: '75mm' }
+      }
+    ]
+  },
+  {
+    id: 2,
+    title: 'Nights Out',
+    description: 'Nights out in Giannitsa',
+    coverImage: '/images/albums/giannitsa/_DSC6134_1.jpg',
+    date: '2020-04-26',
+    photoCount: 4,
+    location: 'Giannitsa, Greece',
+    camera: 'Sony SLT-A37',
+    lens: '28.0-80.0 mm f/3.5-5.6',
+    featured: true,
+    photos: [
+      {
+        id: '1',
+        src: '/images/albums/giannitsa/_DSC6134_1.jpg',
+        settings: { iso: '1600', aperture: '4', shutter: '1/25s', focal: '55mm' }
+      },
+      {
+        id: '2',
+        src: '/images/albums/giannitsa/_DSC2153.jpg',
+        settings: { iso: '3200', aperture: '5.6', shutter: '1/4000s', focal: '300mm' }
+      },
+      {
+        id: '3',
+        src: '/images/albums/giannitsa/_DSC8165.jpg',
+        settings: { iso: '2000', aperture: '4', shutter: '1/60s', focal: '20mm' }
+      },
+      {
+        id: '4',
+        src: '/images/albums/giannitsa/_DSC8286.jpg',
+        settings: { iso: '3200', aperture: '5.6', shutter: '1/30s', focal: '50mm' }
       }
     ]
   }

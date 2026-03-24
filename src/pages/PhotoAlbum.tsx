@@ -72,7 +72,7 @@ const PhotoAlbum = () => {
             <div className="relative overflow-hidden bg-black/20">
               <img
                 src={photo.src}
-                className="w-full h-full object-contain "
+                className="w-full h-[396px] object-cover"
               />
               <div className="absolute inset-0" />
             </div>
@@ -105,7 +105,7 @@ const PhotoAlbum = () => {
             
             <img
               src={selectedPhoto.src}
-              className="max-w-full max-h-full object-contain"
+              className="max-w-full max-h-[800px] object-contain"
             />
           </div>
         </div>
