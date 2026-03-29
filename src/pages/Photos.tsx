@@ -49,9 +49,6 @@ const Photos = () => {
                   <Camera size={16} />
                   <span>{album.camera}</span>
                 </div>
-                <div className="text-xs text-gray-500 mt-2">
-                  {album.lens}
-                </div>
               </div>
             </div>
           </Link>
