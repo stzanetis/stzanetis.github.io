@@ -106,5 +106,57 @@ export const albums: Album[] = [
         settings: { iso: '3200', aperture: '5.6', shutter: '1/30s', focal: '50mm' }
       }
     ]
+  },
+  {
+    id: 3,
+    title: 'Summer Chios',
+    description: 'A collection of summer memories from the island of Chios.',
+    coverImage: '/images/albums/chios/_DSC9352.jpg',
+    date: '2022-07-26',
+    photoCount: 7,
+    location: 'Chios, Greece',
+    camera: 'Sony SLT-A37',
+    lens: '28.0-80.0 mm f/3.5-5.6',
+    featured: false,
+    photos: [
+      {
+        id: '1',
+        src: '/images/albums/chios/_DSC9352.jpg',
+        settings: { iso: '100', aperture: '13', shutter: '1/250s', focal: '28mm' }
+      },
+      {
+        id: '2',
+        src: '/images/albums/chios/_DSC9381.jpg',
+        settings: { iso: '100', aperture: '5.6', shutter: '1/500s', focal: '55mm' }
+      },
+      {
+        id: '3',
+        src: '/images/albums/chios/_DSC9445.jpg',
+        settings: { iso: '100', aperture: '5.6', shutter: '1/250s', focal: '26mm' }
+      },
+      {
+        id: '4',
+        src: '/images/albums/chios/_DSC9479.jpg',
+        settings: { iso: '100', aperture: '7.1', shutter: '1/80s', focal: '20mm' }
+      }
+      ,
+      {
+        id: '5',
+        src: '/images/albums/chios/_DSC9481.jpg',
+        settings: { iso: '100', aperture: '5.6', shutter: '1/50s', focal: '35mm' }
+      }
+      ,
+      {
+        id: '6',
+        src: '/images/albums/chios/_DSC9566.jpg',
+        settings: { iso: '100', aperture: '5.6', shutter: '1/160s', focal: '28mm' }
+      }
+      ,
+      {
+        id: '7',
+        src: '/images/albums/chios/_DSC9612.jpg',
+        settings: { iso: '3200', aperture: '3.5', shutter: '1/10s', focal: '20mm' }
+      }
+    ]
   }
 ];

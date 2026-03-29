@@ -11,7 +11,9 @@ const Photos = () => {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-7xl mx-auto">
-        {albums.map((album) => (
+        {[...albums]
+          .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
+          .map((album) => (
           <Link
             key={album.id}
             to={`/photos/${album.id}`}
