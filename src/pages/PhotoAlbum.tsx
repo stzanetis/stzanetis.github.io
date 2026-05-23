@@ -42,21 +42,18 @@ const PhotoAlbum = () => {
       <div className="bg-[#282828] p-6 mb-8">
         <p className="text-gray-300 text-lg mb-6">{album.description}</p>
         
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-sm">
-          <div className="flex items-center space-x-2 text-gray-300">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-4 text-sm justify-center">
+          <div className="flex items-center space-x-2 text-gray-300 justify-center">
             <MapPin size={16} />
             <span>{album.location}</span>
           </div>
-          <div className="flex items-center space-x-2 text-gray-300">
+          <div className="flex items-center space-x-2 text-gray-300 justify-center">
             <Calendar size={16} />
             <span>{new Date(album.date).toLocaleDateString()}</span>
           </div>
-          <div className="flex items-center space-x-2 text-gray-300">
+          <div className="flex items-center space-x-2 text-gray-300 justify-center">
             <Camera size={16} />
             <span>{album.camera}</span>
-          </div>
-          <div className="text-gray-300">
-            <span className="font-medium">Lens:</span> {album.lens}
           </div>
         </div>
       </div>

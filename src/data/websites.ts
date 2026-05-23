@@ -29,5 +29,15 @@ export const websites: Website[] = [
         image: '/images/websites/splash.png',
         liveUrl: 'https://stzanetis.github.io/SPLASH/',
         date: '2025-08-02'
-    }
+    },
+    {
+        id: 3,
+        title: 'SOCrates Dashboard',
+        description: 'An interactive dashboard for monitoring and managing the SOCrates system',
+        category: 'dashboard',
+        technologies: ['React', 'TypeScript'],
+        image: '/images/websites/socrates.png',
+        liveUrl: 'https://socrates-ef2b.onrender.com/dashboard',
+        date: '2026-03-23'
+    },
 ];

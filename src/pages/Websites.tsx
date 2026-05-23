@@ -33,7 +33,7 @@ const Websites = () => {
                 <div className="flex gap-6 text-sm text-gray-400">
                   <div className="flex items-center gap-2">
                   <Calendar size={16} />
-                  <span>{new Date(website.date).toLocaleDateString()}</span>
+                  <span>{new Date(website.date).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' })}</span>
                   </div>
                   <div className="flex items-center gap-2">
                   <Code size={16} />
